@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/rajyewale99/Codediary/tree/master/2409-count-days-spent-together) |
 | [2785-sort-vowels-in-a-string](https://github.com/rajyewale99/Codediary/tree/master/2785-sort-vowels-in-a-string) |
 | [2833-furthest-point-from-origin](https://github.com/rajyewale99/Codediary/tree/master/2833-furthest-point-from-origin) |
+| [3210-find-the-encrypted-string](https://github.com/rajyewale99/Codediary/tree/master/3210-find-the-encrypted-string) |
 | [3503-longest-palindrome-after-substring-concatenation-i](https://github.com/rajyewale99/Codediary/tree/master/3503-longest-palindrome-after-substring-concatenation-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rajyewale99/Codediary/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3582-generate-tag-for-video-caption](https://github.com/rajyewale99/Codediary/tree/master/3582-generate-tag-for-video-caption) |

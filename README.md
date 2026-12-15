@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/rajyewale99/Leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajyewale99/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/rajyewale99/Codediary/tree/master/0836-rectangle-overlap) |
+| [1025-divisor-game](https://github.com/rajyewale99/Codediary/tree/master/1025-divisor-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rajyewale99/Codediary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/rajyewale99/Codediary/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rajyewale99/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rajyewale99/Codediary/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/rajyewale99/Codediary/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/rajyewale99/Leetcode/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/rajyewale99/Codediary/tree/master/1025-divisor-game) |
 | [1668-maximum-repeating-substring](https://github.com/rajyewale99/Codediary/tree/master/1668-maximum-repeating-substring) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/rajyewale99/Codediary/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [3503-longest-palindrome-after-substring-concatenation-i](https://github.com/rajyewale99/Codediary/tree/master/3503-longest-palindrome-after-substring-concatenation-i) |
@@ -331,4 +333,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1668-maximum-repeating-substring](https://github.com/rajyewale99/Codediary/tree/master/1668-maximum-repeating-substring) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/rajyewale99/Codediary/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/rajyewale99/Codediary/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/rajyewale99/Codediary/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->

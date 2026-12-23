@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/rajyewale99/Codediary/tree/master/0041-first-missing-positive) |
+| [0075-sort-colors](https://github.com/rajyewale99/Codediary/tree/master/0075-sort-colors) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rajyewale99/Codediary/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0169-majority-element](https://github.com/rajyewale99/Codediary/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/rajyewale99/Codediary/tree/master/0198-house-robber) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/rajyewale99/Codediary/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/rajyewale99/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/rajyewale99/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rajyewale99/Codediary/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/rajyewale99/Codediary/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/rajyewale99/Codediary/tree/master/0169-majority-element) |
 | [0506-relative-ranks](https://github.com/rajyewale99/Leetcode/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajyewale99/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -361,4 +364,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/rajyewale99/Codediary/tree/master/2104-sum-of-subarray-ranges) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rajyewale99/Codediary/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rajyewale99/Codediary/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->

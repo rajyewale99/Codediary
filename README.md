@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/rajyewale99/Codediary/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2295-replace-elements-in-an-array](https://github.com/rajyewale99/Codediary/tree/master/2295-replace-elements-in-an-array) |
 | [2748-number-of-beautiful-pairs](https://github.com/rajyewale99/Codediary/tree/master/2748-number-of-beautiful-pairs) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/rajyewale99/Codediary/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/rajyewale99/Codediary/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rajyewale99/Codediary/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/rajyewale99/Codediary/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rajyewale99/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2409-count-days-spent-together](https://github.com/rajyewale99/Codediary/tree/master/2409-count-days-spent-together) |
 | [2748-number-of-beautiful-pairs](https://github.com/rajyewale99/Codediary/tree/master/2748-number-of-beautiful-pairs) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/rajyewale99/Codediary/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/rajyewale99/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/rajyewale99/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rajyewale99/Codediary/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/rajyewale99/Codediary/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/rajyewale99/Codediary/tree/master/3142-check-if-grid-satisfies-conditions) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/rajyewale99/Codediary/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/rajyewale99/Codediary/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3364-minimum-positive-sum-subarray](https://github.com/rajyewale99/Codediary/tree/master/3364-minimum-positive-sum-subarray) |
 | [3452-sum-of-good-numbers](https://github.com/rajyewale99/Codediary/tree/master/3452-sum-of-good-numbers) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/rajyewale99/Codediary/tree/master/3471-find-the-largest-almost-missing-integer) |

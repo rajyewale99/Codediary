@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rajyewale99/Codediary/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/rajyewale99/Codediary/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/rajyewale99/Codediary/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rajyewale99/Codediary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/rajyewale99/Codediary/tree/master/2295-replace-elements-in-an-array) |
 | [2748-number-of-beautiful-pairs](https://github.com/rajyewale99/Codediary/tree/master/2748-number-of-beautiful-pairs) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/rajyewale99/Codediary/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1668-maximum-repeating-substring](https://github.com/rajyewale99/Codediary/tree/master/1668-maximum-repeating-substring) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rajyewale99/Codediary/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rajyewale99/Codediary/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rajyewale99/Codediary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rajyewale99/Codediary/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/rajyewale99/Codediary/tree/master/2409-count-days-spent-together) |
 | [2785-sort-vowels-in-a-string](https://github.com/rajyewale99/Codediary/tree/master/2785-sort-vowels-in-a-string) |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/rajyewale99/Codediary/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rajyewale99/Codediary/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rajyewale99/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rajyewale99/Codediary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rajyewale99/Codediary/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rajyewale99/Codediary/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/rajyewale99/Codediary/tree/master/2104-sum-of-subarray-ranges) |
@@ -218,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/rajyewale99/Codediary/tree/master/0169-majority-element) |
 | [0819-most-common-word](https://github.com/rajyewale99/Leetcode/tree/master/0819-most-common-word) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/rajyewale99/Codediary/tree/master/1814-count-nice-pairs-in-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rajyewale99/Codediary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2748-number-of-beautiful-pairs](https://github.com/rajyewale99/Codediary/tree/master/2748-number-of-beautiful-pairs) |
 | [2833-furthest-point-from-origin](https://github.com/rajyewale99/Codediary/tree/master/2833-furthest-point-from-origin) |
 | [3843-first-element-with-unique-frequency](https://github.com/rajyewale99/Codediary/tree/master/3843-first-element-with-unique-frequency) |
